@@ -21,6 +21,10 @@ ui:
 # operational: Indicates resolved issues or normal operations (green theme)
 # none: Neutral announcements with no specific severity (gray theme, default if none are specified)
 announcements:
+  - timestamp: 2026-18-12:09:00:00.000+00:00
+    type: information
+    message: | 
+      Christmas and New Year Support: The Service will operate with reduced support availability over the Christmas and New Year period. Support requests will not be monitored from 25th - 4th January, so any requests will go unanswered during this time-window.
   - timestamp: 2026-07-10T15:00:00.000+00:00
     type: information
     message: | 
